@@ -38,6 +38,12 @@ These findings motivate further investigation into the distinction between repli
 
 [Explore the experimental data and reproducibility materials](publication001/)
 
+### E018 — Regenerating the Conditions for Persistence
+
+*November 17, 2026 · Track 02*
+
+[Download the reproducibility package](publication005/ABIO_P1_E018_Reproducibility_Package.zip). The archive includes the simulation code, protocols, and the cross-catalog, pulse-repair, and no-direct-self-copy retest datasets.
+
 ## Long-term vision
 
 We are interested in whether computational environments can support the spontaneous emergence of autonomous, evolving virtual organisms.
